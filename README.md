@@ -1,5 +1,9 @@
 # hash-bench-gb
 
+> Part of the **[hash-bench](https://github.com/dmang-dev/hash-bench)**
+> cross-platform suite — the same hash-algorithm sources timed natively
+> on seven Nintendo consoles (NES · GB/GBC · GBA · NDS · DSi · 3DS · N64).
+
 A hashing-algorithm benchmark cartridge for the **Game Boy** and
 **Game Boy Color**. Hashes a 1024-byte buffer with **18 algorithms**
 — 15 non-cryptographic (CRC-8, CRC-16, CRC-32, Adler-32, Fletcher-16,
